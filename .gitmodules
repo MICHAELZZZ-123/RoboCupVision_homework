@@ -4,3 +4,7 @@
 [submodule "hw2_cv1"]
 	path = hw2_cv1
 	url = https://github.com/MICHAELZZZ-123/cv1.git
+[submodule "hw3_cv2"]
+	path = hw3_cv2
+	url = https://github.com/MICHAELZZZ-123/hw3_cv2.git
+	branch = hw3-cv2-赵冠棋
