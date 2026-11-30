@@ -1,9 +1,11 @@
 [submodule "hw1_python"]
 	path = hw1_python
 	url = https://github.com/MICHAELZZZ-123/hw1_python.git
+	branch = hw1-python-赵冠棋
 [submodule "hw2_cv1"]
 	path = hw2_cv1
 	url = https://github.com/MICHAELZZZ-123/cv1.git
+	branch = hw2-cv1-赵冠棋
 [submodule "hw3_cv2"]
 	path = hw3_cv2
 	url = https://github.com/MICHAELZZZ-123/hw3_cv2.git
